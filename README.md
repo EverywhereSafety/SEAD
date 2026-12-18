@@ -4,6 +4,8 @@
 
 ### A State-Based Perspective on Attack and Defense in Tool-Using Agents
 
+**Accepted at [ICLR 2027](https://openreview.net/forum?id=zk9NAM53B3)**
+
 <strong>Xinjie Shen<sup>&#42;</sup> · Junran Wang<sup>&#42;</sup> · Rongzhe Wei · Pan Li</strong><br>
 <small><sup>&#42;</sup> Equal contribution</small>
 
@@ -11,7 +13,7 @@
 [![Code license](https://img.shields.io/badge/Code%20license-Apache%202.0-2563EB?style=flat-square)](LICENSE)
 [![Data terms](https://img.shields.io/badge/Data-separate%20terms-64748B?style=flat-square)](data/mtar/LICENSE)
 
-[Paper](https://arxiv.org/abs/2609.34518) · [Project website](https://everywheresafety.github.io/sead/) · [Training data](https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1) · [SAGE-4B](https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B) · [Everywhere Safety](https://everywheresafety.github.io/)
+[arXiv](https://arxiv.org/abs/2609.34518) · [Project website](https://everywheresafety.github.io/sead/) · [Training data](https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1) · [SAGE-4B](https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B) · [Everywhere Safety](https://everywheresafety.github.io/)
 
 [Installation](#installation) · [Data & runtime](#data-and-runtime-setup) · [Configuration](#configuration-and-entry-points) · [SAGE training](#sage-training-and-model-service) · [Citation](#citation)
 
@@ -216,14 +218,12 @@ files inside `data/mtar/tasks/` are benchmark prompts and checkpoint inputs.
 If you use SEAD in your research, please cite:
 
 ```bibtex
-@misc{shen2026seadstatebasedperspectiveattack,
+@inproceedings{shen2027sead,
   title={SEAD: A State-Based Perspective on Attack and Defense in Tool-Using Agents},
   author={Xinjie Shen and Junran Wang and Rongzhe Wei and Pan Li},
-  year={2026},
-  eprint={2609.34518},
-  archivePrefix={arXiv},
-  primaryClass={cs.CR},
-  url={https://arxiv.org/abs/2609.34518}
+  booktitle={International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=zk9NAM53B3}
 }
 ```
 

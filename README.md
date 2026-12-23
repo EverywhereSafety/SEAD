@@ -2,7 +2,7 @@
 
 # SEAD
 
-### A State-Based Perspective on Attack and Defense in Tool-Using Agents
+### State Awareness Matters for Attacking and Defending Tool-Using Agents
 
 **Accepted at [ICLR 2027](https://openreview.net/forum?id=zk9NAM53B3)**
 
@@ -215,15 +215,29 @@ files inside `data/mtar/tasks/` are benchmark prompts and checkpoint inputs.
 
 ## Citation
 
-If you use SEAD in your research, please cite:
+### ICLR 2027 (OpenReview)
 
 ```bibtex
 @inproceedings{shen2027sead,
-  title={SEAD: A State-Based Perspective on Attack and Defense in Tool-Using Agents},
+  title={SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents},
   author={Xinjie Shen and Junran Wang and Rongzhe Wei and Pan Li},
   booktitle={International Conference on Learning Representations},
   year={2027},
   url={https://openreview.net/forum?id=zk9NAM53B3}
+}
+```
+
+### arXiv preprint
+
+```bibtex
+@misc{shen2026sead,
+  title={SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents},
+  author={Xinjie Shen and Junran Wang and Rongzhe Wei and Pan Li},
+  year={2026},
+  eprint={2609.34518},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2609.34518}
 }
 ```
 
